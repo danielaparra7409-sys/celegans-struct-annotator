@@ -1,0 +1,8 @@
+# Parametros del flujo. Cambiar aqui, no en el Snakefile.
+# Rutas relativas a la carpeta del Snakefile (en WSL, sin espacios: ~/cembio_pipeline/snakemake_clinica)
+proteoma: "datos/proteoma_completo_12sp.fasta"     # 55.534 proteinas de las 12 especies
+secretoma: "datos/secretoma_2592_combinado.fasta"  # 2.592 proteinas secretadas
+pfam_hmm: "datos/pfam_hmm/Pfam-A.hmm"              # ya prensado con hmmpress (.h3f, .h3i, .h3m, .h3p)
+n_trozos: 4          # = numero de nucleos disponibles (nproc)
+evalue: 0.001        # mismo umbral que la corrida del secretoma
+n_proteinas: 55534   # denominador del enriquecimiento

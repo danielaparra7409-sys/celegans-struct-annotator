@@ -1,0 +1,24 @@
+# PANEL C FINAL (igual que Tagirdzhanova et al. 2025, Fig. 7C)
+# Modelo ColabFold de la proteina CeMbio CP059139.1_1228 (Pseudomonas berkeleyensis, DNasa tipo colicina)
+# superpuesto a la DNasa de colicina E9 cristalizada (PDB 1BXI, cadena B).
+# ANTES DE CORRER: descomprime el .zip de ColabFold en la carpeta paneles_CD y cambia RUTA_PDB_RANK1
+# por el archivo que termina en "_rank_001_..._model_X_seed_000.pdb".
+# En ColabFold el pLDDT viene guardado en la columna B-factor, por eso 'color bfactor' funciona.
+
+close session
+open "RUTA_PDB_RANK1"            # modelo #1 (ColabFold)
+open 1bxi                        # efector conocido #2
+delete #2/A                      # quita la proteina de inmunidad Im9
+delete #1 & @@bfactor<=55        # como el paper: regiones desordenadas (pLDDT <= 55)
+matchmaker #2/B to #1            # superposicion; anota el RMSD que sale en el Log
+color bfactor #1 palette alphafold
+color #2 hotpink
+lighting soft
+graphics silhouettes true
+set bgColor white
+view
+2dlabels text "Colicin E9 DNase (PDB: 1BXI)" xpos 0.03 ypos 0.12 size 20 color hotpink
+2dlabels text "CP059139.1_1228 (P. berkeleyensis)" xpos 0.03 ypos 0.06 size 20 color midnightblue
+save panel_C_final.png width 1600 height 1200 supersample 3
+# Barra pLDDT: Tools > General > Color Key, o el comando:
+# key  orange:0 yellow:50 cornflowerblue:70 blue:90  pos 0.65,0.08 size 0.3,0.03

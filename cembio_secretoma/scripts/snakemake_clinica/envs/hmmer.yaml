@@ -1,0 +1,6 @@
+# Entorno conda para la regla hmmscan (Snakemake lo crea con --use-conda)
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - hmmer=3.4

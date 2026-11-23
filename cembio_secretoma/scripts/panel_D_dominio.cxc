@@ -1,0 +1,23 @@
+# PANEL D  (estilo Tagirdzhanova et al. 2025, Fig. 7C/D) -- VERSION DOMINIOS
+# Dominio Pfam Endonuclease I (PF04231) (recortado del modelo AlphaFold de P25736, homologo de JACAWY010000001.1_1127 de P. nemavictus), hoja del arbol de dominios,
+# superpuesto a la endonucleasa Vvn de Vibrio vulnificus (PDB 1ouo, cadena A).
+# Uso: ChimeraX > File > Open > este archivo. Necesita internet para bajar el PDB.
+close session
+open "C:/Users/Daniela/OneDrive - Universidad Nacional de Colombia/Escritorio/Tareas/Trabajo C.elegans/CeMbio/figura7_cembio/dominios/myfam_dominios/structs/P25736_28_230.pdb"
+open 1ouo
+
+matchmaker #2/A to #1
+color bfactor #1 palette alphafold
+color #2 salmon
+lighting soft
+graphics silhouettes true
+set bgColor white
+hide atoms
+view
+zoom 0.85
+move y 4
+2dlabels text "Vibrio vulnificus endonuclease Vvn (PDB: 1OUO)" xpos 0.03 ypos 0.10 size 18 color salmon
+2dlabels text "JACAWY010000001.1_1127 (P. nemavictus)" xpos 0.03 ypos 0.04 size 18 color midnightblue
+key #ff7d45:0 #ffdb13:50 #65cbf3:70 #0053d6:90 pos 0.62,0.90 size 0.32,0.035
+2dlabels text "pLDDT" xpos 0.62 ypos 0.95 size 16 color black
+save "C:/Users/Daniela/OneDrive - Universidad Nacional de Colombia/Escritorio/Tareas/Trabajo C.elegans/CeMbio/figura7_cembio/paneles_CD/panel_D_final.png" width 1600 supersample 3

@@ -1,0 +1,18 @@
+# PANEL C  (estilo Tagirdzhanova et al. 2025, Fig. 7C/D) -- VERSION DOMINIOS
+# Dominio Pfam DNase/tRNase de colicina (PF12639) (recortado del modelo AlphaFold de P09882, homologo de CP059139.1_1228 de P. berkeleyensis), hoja del arbol de dominios,
+# superpuesto a la DNasa de colicina E9 (PDB 1bxi, cadena B).
+# Uso: ChimeraX > File > Open > este archivo. Necesita internet para bajar el PDB.
+close session
+open "C:/Users/Daniela/OneDrive - Universidad Nacional de Colombia/Escritorio/Tareas/Trabajo C.elegans/CeMbio/figura7_cembio/dominios/myfam_dominios/structs/P09882_121_200.pdb"
+open 1bxi
+delete #2/A
+matchmaker #2/B to #1
+color bfactor #1 palette alphafold
+color #2 hotpink
+lighting soft
+graphics silhouettes true
+set bgColor white
+view
+2dlabels text "Colicin E9 DNase (PDB: 1BXI)" xpos 0.03 ypos 0.12 size 20 color hotpink
+2dlabels text "CP059139.1_1228 DNase domain (P. berkeleyensis)" xpos 0.03 ypos 0.06 size 20 color midnightblue
+save "C:/Users/Daniela/OneDrive - Universidad Nacional de Colombia/Escritorio/Tareas/Trabajo C.elegans/CeMbio/figura7_cembio/paneles_CD/panel_C_dominio.png" width 1600 height 1200 supersample 3

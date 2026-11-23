@@ -1,0 +1,195 @@
+pfam	descripcion	n_secretoma	n_resto	especies_secretoma	proteinas_secretoma
+HTH_18	Helix-turn-helix domain	1	477	Ochrobactrum_vermis	PCOC01000002.1_681
+MerR	MerR family regulatory protein	1	78	Stenotrophomonas_indicatrix	JACAWX010000001.1_1010
+MerR_1	MerR HTH family regulatory protein	1	74	Stenotrophomonas_indicatrix	JACAWX010000001.1_1010
+MerR-DNA-bind	MerR, DNA binding	1	50	Stenotrophomonas_indicatrix	JACAWX010000001.1_1010
+Sigma54_DBD	Sigma-54, DNA binding domain	1	13	Comamonas_piscis	CP058554.1_4558
+HTH_1	Bacterial regulatory helix-turn-helix protein, lysR family	0	726		
+HTH_AraC	Bacterial regulatory helix-turn-helix proteins, AraC family	0	408		
+GntR	Bacterial regulatory proteins, gntR family	0	302		
+Sigma70_r4_2	Sigma-70, region 4	0	301		
+TetR_N	Bacterial regulatory proteins, tetR family	0	276		
+Sigma70_r4	Sigma-70, region 4	0	248		
+MarR_2	MarR family	0	234		
+Sigma70_r2	Sigma-70 region 2	0	216		
+HTH_24	Winged helix-turn-helix DNA-binding	0	212		
+GerE	Bacterial regulatory proteins, luxR family	0	210		
+Trans_reg_C	Transcriptional regulatory protein, C terminal	0	206		
+MarR	MarR family	0	188		
+HTH_23	Homeodomain-like domain	0	177		
+HTH_3	Helix-turn-helix	0	172		
+HTH_31	Helix-turn-helix domain	0	140		
+HTH_IclR	IclR helix-turn-helix domain	0	135		
+HTH_11	HTH domain	0	133		
+HTH_Crp_2	Crp-like helix-turn-helix domain	0	123		
+HTH_20	Helix-turn-helix domain	0	106		
+HTH_28	Helix-turn-helix domain	0	106		
+HTH_8	Bacterial regulatory protein, Fis family	0	101		
+HTH_AsnC-type	AsnC-type helix-turn-helix domain	0	99		
+HTH_19	Helix-turn-helix domain	0	94		
+HTH_Tnp_1	Transposase	0	91		
+HxlR	HxlR-like helix-turn-helix	0	88		
+HTH_29	Winged helix-turn helix	0	77		
+HTH_DeoR	DeoR-like helix-turn-helix domain	0	73		
+IclR_C	Bacterial transcriptional regulator IclR C-terminal	0	73		
+HTH_5	Bacterial regulatory protein, arsR family	0	68		
+HTH_26	Cro/C1-type HTH DNA-binding domain	0	67		
+HTH_27	Winged helix DNA-binding domain	0	64		
+CSD	'Cold-shock' DNA-binding domain	0	57		
+Staph_reg_Sar_Rot	Transcriptional regulator SarA/Rot	0	56		
+HTH_30	PucR C-terminal helix-turn-helix domain	0	54		
+LytTR	LytTr DNA-binding domain	0	54		
+TrmB	Sugar-specific transcriptional regulator TrmB	0	51		
+HTH_32	Homeodomain-like domain	0	50		
+Rrf2	Iron-dependent Transcriptional regulator	0	47		
+Bac_DNA_binding	Bacterial DNA-binding protein	0	44		
+HTH_6	Helix-turn-helix domain, rpiR family	0	43		
+Arabinose_bd	Arabinose-binding domain of AraC transcription regulator, N-term	0	42		
+HTH_17	Helix-turn-helix domain	0	41		
+FUR	Ferric uptake regulator family	0	34		
+HTH_25	Helix-turn-helix domain	0	34		
+HTH_21	HTH-like domain	0	34		
+Arm-DNA-bind_3	Arm DNA-binding domain	0	33		
+DNA_binding_1	6-O-methylguanine DNA methyltransferase, DNA binding domain	0	33		
+Crp	Bacterial regulatory proteins, crp family	0	33		
+HMGL-like	HMGL-like	0	33		
+Fe_dep_repress	Iron dependent repressor, N-terminal DNA binding domain	0	28		
+HTH_7	Helix-turn-helix domain of resolvase	0	28		
+HTH_38	Helix-turn-helix domain	0	26		
+PadR	Transcriptional regulator PadR-like family	0	24		
+HTH_34	Winged helix DNA-binding domain	0	24		
+zf-dskA_traR	Prokaryotic dksA/traR C4-type zinc finger	0	22		
+AraC_N	AraC-type transcriptional regulator N-terminus	0	21		
+TetR_C_13_2	Transcriptional regulator LmrA/YxaF-like, C-terminal domain	0	20		
+zf-FPG_IleRS	Zinc finger found in FPG and IleRS	0	20		
+HTH_50	Helix-turn-helix domain	0	19		
+UvrA_DNA-bind	UvrA DNA-binding domain	0	18		
+TrwB_AAD_bind	Type IV secretion-system coupling protein DNA-binding domain	0	16		
+Zn_ribbon_Top1	Topoisomerase DNA binding C4 zinc finger	0	16		
+HTH_41	Helix-turn-helix domain	0	15		
+HTH_37	Helix-turn-helix domain	0	15		
+Histone_HNS	H-NS histone C-terminal domain	0	13		
+Bac_DnaA_C	Bacterial dnaA protein helix-turn-helix	0	13		
+HTH_36	Helix-turn-helix domain	0	13		
+Zn_ribbon_DnaG	CHC2 zinc finger	0	13		
+HTH_ParB	ParB HTH domain	0	13		
+zf-IS66	zinc-finger binding domain of transposase IS66	0	13		
+zf-C4_ClpX	ClpX C4-type zinc finger	0	12		
+RecR_ZnF	RecR, Cys4-zinc finger domain	0	12		
+PriA_3primeBD	3'DNA-binding domain (3'BD)	0	12		
+DNA_ligase_ZBD	NAD-dependent DNA ligase C4 zinc finger domain	0	12		
+LexA_DNA_bind	LexA DNA binding domain	0	12		
+WHD_NrtR	NrtR DNA-binding winged helix domain	0	12		
+HTH_PafC	PafC helix-turn-helix domain	0	11		
+Phage_CI_repr	Bacteriophage CI repressor helix-turn-helix domain	0	11		
+MLTR_LBD	MmyB-like transcription regulator ligand binding domain	0	11		
+YbaB_DNA_bd	YbaB/EbfC DNA-binding family	0	11		
+HTH_46	Winged helix-turn-helix DNA binding	0	10		
+Pro_dh-DNA_bdg	DNA-binding domain of Proline dehydrogenase	0	10		
+HTH_Tnp_ISL3	Helix-turn-helix domain of transposase family ISL3	0	9		
+RHH_4	Ribbon-helix-helix domain	0	9		
+WHD_HrcA	Winged helix-turn-helix transcription repressor, HrcA DNA-binding	0	8		
+VF530	DNA-binding protein VF530	0	8		
+Zn_ribbon_ACC	Acetyl-CoA carboxylase zinc finger domain	0	8		
+MlrA_C	Transcriptional regulator MlrA, C-terminal domain	0	8		
+HTH_Mga	M protein trans-acting positive regulator (MGA) HTH domain	0	8		
+Fis_N	DNA-binding protein Fis N-terminal domain	0	7		
+HTH_40	Helix-turn-helix domain	0	7		
+MlrA_helical	Transcriptional regulator MlrA, helical domain	0	7		
+HTH_22	HTH domain	0	7		
+Histone_HNS_N	H-NS histone-like proteins, N-terminal domain	0	7		
+RHH_1	Ribbon-helix-helix protein, copG family	0	7		
+HTH_35	Winged helix-turn-helix DNA-binding	0	7		
+HTH_33	Winged helix-turn helix	0	7		
+SWIM	SWIM zinc finger	0	7		
+zf-CHCC	Zinc-finger domain	0	7		
+YqjI_C	YqjI-type transcriptional regulator, C-terminal domain	0	7		
+Ogr_Delta	Ogr/Delta-like zinc finger	0	6		
+Zn_ribbon_bTOP1	Topoisomerase I, zinc finger	0	6		
+Arc	Arc-like DNA binding domain	0	6		
+Arg_repressor	Arginine repressor, DNA binding domain	0	6		
+HTH_Tnp_Tc3_2	Transposase	0	6		
+P22_Cro	DNA-binding transcriptional regulator Cro	0	5		
+Arm-DNA-bind_2	Arm DNA-binding domain	0	5		
+YccV-like	Hemimethylated DNA-binding protein YccV like	0	5		
+RcsA_N	Transcriptional regulator RcsA, N-terminal dimerisation domain	0	5		
+YfeC-like	Transcription regulator YfeC-like	0	5		
+DnaT	DnaT DNA-binding domain	0	4		
+GlnR_1st	Transcription regulator GlnR, N-terminal domain	0	4		
+HTH_64	DpiA-like helix-turn-helix domain	0	4		
+Mga	Mga helix-turn-helix domain	0	4		
+Xre-like-HTH	Antitoxin Xre-like helix-turn-helix domain	0	4		
+HMG-CoA_red	Hydroxymethylglutaryl-coenzyme A reductase	0	4		
+RHH_9	Ribbon-helix-helix protein	0	3		
+DnaT_2	Putative DnaT-like ssDNA binding protein	0	3		
+MerR_2	MerR HTH family regulatory protein	0	3		
+HMG_CoA_synt_N	Hydroxymethylglutaryl-coenzyme A synthase N terminal	0	3		
+HTH_62	Recombinase-like helix-turn-helix domain	0	3		
+RtcR_C	RtcR C-terminal DNA-binding domain	0	3		
+ABATE	Putative stress-induced transcription regulator	0	3		
+zf-CGNR	CGNR zinc finger	0	3		
+MetJ	Met Apo-repressor, MetJ	0	3		
+BrkDBD	Brinker DNA-binding domain	0	3		
+WHD_BrxR	BrxR transcriptional regulator winged helix-turn-helix domain	0	3		
+BrxR_CTD	BrxR transcriptional regulator, C-terminal dimerization domain	0	3		
+PHB_acc_N	PHB/PHA accumulation regulator DNA-binding domain	0	3		
+Arm-DNA-bind_5	Arm DNA-binding domain	0	3		
+Crl	Sigma factor-binding transcriptional regulator Crl	0	3		
+AbiEi_3	Transcriptional regulator, AbiEi antitoxin, Type IV TA system	0	3		
+zf-HC2	Putative zinc-finger	0	3		
+UPF0122	Putative helix-turn-helix protein, YlxM / p13 like	0	3		
+ROS_MUCR	ROS/MUCR transcriptional regulator protein	0	3		
+WHD_phage_rep	Winged helix-turn-helix phage repressor	0	3		
+HTH_45	Winged helix-turn-helix	0	2		
+GapR_DNA-bd	GapR-like, DNA-binding domain	0	2		
+CENP-B_N	CENP-B N-terminal DNA-binding domain	0	2		
+HTH_77	Winged helix-turn-helix domain	0	2		
+RovC_DNA-bd	T6SS, Transcription factor, DNA binding domain	0	2		
+RHH_8	Ribbon-Helix-Helix transcriptional regulator family	0	2		
+RecQ-1-like_HTH	RecQ-1-like, helix-turn-helix domain	0	2		
+TetR_C_43	Transcriptional regulator SbtR-like, C-terminal domain	0	2		
+bHLH_IRO3	Iron-related transcription factor 3 bHLH domain	0	2		
+DicA_C	HTH-type transcriptional regulator DicA C-terminal region	0	2		
+HilA_2nd	HilA/YgeH-like transcriptional regulator, second domain	0	2		
+HTH_67	Helix-turn-helix family	0	2		
+AbiEi_3_N	Transcriptional regulator, AbiEi antitoxin N-terminal domain	0	2		
+KfrA_N	Plasmid replication region DNA-binding N-term	0	2		
+HTH_43	Winged helix-turn helix	0	2		
+RHH_5	CopG-like RHH_1 or ribbon-helix-helix domain, RHH_5	0	2		
+HVO_2718	Transcription regulator HVO_2718-like HTH domain	0	2		
+Zn_ribbon_TFIIB	Transcription factor zinc-finger	0	2		
+FeoC	FeoC like transcriptional regulator	0	2		
+zf-HYPF	HypF finger	0	2		
+HTH_39	Winged helix-turn-helix domain	0	2		
+HTH_Tnp_IS630	Transposase	0	2		
+HTH_78	Domain of unknown function	0	2		
+HMG_CoA_synt_C	Hydroxymethylglutaryl-coenzyme A synthase C terminal	0	1		
+CggR_N	CggR N-terminal DNA binding domain	0	1		
+HTH_SB	Sleeping Beauty transposase HTH domain	0	1		
+TFIIA	Transcription factor IIA, alpha/beta subunit	0	1		
+HTH_54	ParA helix turn helix domain	0	1		
+HTH_65	Winged helix domain	0	1		
+Trans_reg_dom	Proteobacterial transcriptional regulator-like domain	0	1		
+WHD_BREX_BrxC	BREX ATP-binding protein BrxC winged helix-turn-helix domain	0	1		
+HTH_SpdB_C	SpdB plasmid transfer protein, C-terminal HTH domain	0	1		
+AbiEi_2	Transcriptional regulator, AbiEi antitoxin, Type IV TA system	0	1		
+HTH_micro	HTH-like	0	1		
+Arm-DNA-bind_1	Bacteriophage lambda integrase, Arm DNA-binding domain	0	1		
+HTH_13	HTH DNA binding domain	0	1		
+Put_DNA-bind_N	Putative DNA-binding protein N-terminus	0	1		
+zf-CDGSH	Iron-binding zinc finger CDGSH type	0	1		
+HTH_Tnp_Mu_1	Mu DNA-binding domain	0	1		
+AbiEi_4	Transcriptional regulator, AbiEi antitoxin	0	1		
+HTH_Tnp_1_2	Helix-turn-helix of insertion element transposase	0	1		
+HTH_10	HTH DNA binding domain	0	1		
+zf-ChsH2	ChsH2, rubredoxin-like zinc ribbon domain	0	1		
+HTH_TnsB	TnsB transposase helix-turn-helix domain	0	1		
+HTH_OrfB_IS605	Helix-turn-helix domain	0	1		
+RHH_3	Ribbon-helix-helix domain	0	1		
+HTH_47	winged helix-turn-helix	0	1		
+IRF-2BP1_2	Interferon regulatory factor 2-binding protein zinc finger	0	1		
+zf_DPOE_2	Zinc finger domain of DNA polymerase-epsilon	0	1		
+Arm-DNA-bind_4	Arm DNA-binding domain	0	1		
+DIP2311-like_C	Transcriptional regulator DIP2311-like, C-terminal domain	0	1		
+zf-LITAF-like	LITAF-like zinc ribbon domain	0	1		
+HTH_WhiA	WhiA C-terminal HTH domain	0	1		

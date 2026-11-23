@@ -1,0 +1,8 @@
+categoria	proteinas_secretoma	pct_secretoma	proteinas_resto	pct_resto	OR_Haldane	p	q_BH
+Flagelo / pili / fimbrias	214	8.3	344	0.65	13.8	5.727695860476252e-136	4.0093871023333765e-135
+Adhesion / repeticiones de union	148	5.7	350	0.66	9.1	4.054873394039027e-76	9.46137125275773e-76
+Secrecion / toxinas (RHS, T6SS, RTX, autotransp., fago-cola)	309	11.9	1013	1.91	6.9	5.335651247274094e-128	1.867477936545933e-127
+Glicosil hidrolasas / carbohidratos	117	4.5	431	0.81	5.8	5.117148916828517e-44	8.955010604449905e-44
+Lipasas / esterasas	127	4.9	1004	1.9	2.7	9.138111991927064e-20	1.279335678869789e-19
+Proteasas / peptidasas	149	5.7	1945	3.67	1.6	2.530527089690651e-07	2.9522816046390933e-07
+Nucleasas (ADN/ARN)	33	1.3	771	1.46	0.9	0.7994801274854965	0.7994801274854965

@@ -1,0 +1,20 @@
+# PANEL D FINAL (igual que Tagirdzhanova et al. 2025, Fig. 7D)
+# Modelo ColabFold de la proteina CeMbio JACAWY010000001.1_1127 (Pantoea nemavictus, Endonucleasa I)
+# superpuesto a la endonucleasa Vvn de Vibrio vulnificus cristalizada (PDB 1OUO, cadena A).
+# ANTES DE CORRER: cambia RUTA_PDB_RANK1 por el archivo "_rank_001_..." del .zip de ColabFold.
+
+close session
+open "RUTA_PDB_RANK1"            # modelo #1 (ColabFold)
+open 1ouo                        # endonucleasa conocida #2
+delete #1 & @@bfactor<=55        # como el paper: regiones desordenadas (pLDDT <= 55)
+delete #1:1-19                   # peptido senal (revisalo con SignalP 6.0; aqui ~1-19)
+matchmaker #2/A to #1
+color bfactor #1 palette alphafold
+color #2 salmon
+lighting soft
+graphics silhouettes true
+set bgColor white
+view
+2dlabels text "Vibrio vulnificus endonuclease Vvn (PDB: 1OUO)" xpos 0.03 ypos 0.12 size 20 color salmon
+2dlabels text "JACAWY010000001.1_1127 (P. nemavictus)" xpos 0.03 ypos 0.06 size 20 color midnightblue
+save panel_D_final.png width 1600 height 1200 supersample 3

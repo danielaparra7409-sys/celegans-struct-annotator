@@ -1,0 +1,26 @@
+ENRIQUECIMIENTO DE DOMINIOS: secretoma vs proteoma completo (correr en WSL/Ubuntu)
+Necesitas lo mismo que ya usaste para el secretoma: HMMER3 y pfam_hmm/Pfam-A.hmm (ya prensado).
+
+PASO 1. Copiar el proteoma completo (55.534 proteinas, ya unido en un solo FASTA) y correr hmmscan
+(mismos parametros que el secretoma, para que sean comparables; tarda horas, dejalo en segundo plano)
+
+cd ~/cembio_pipeline
+cp "/mnt/c/Users/Daniela/OneDrive - Universidad Nacional de Colombia/Escritorio/Tareas/Trabajo C.elegans/CeMbio/proteoma_completo_12sp.fasta" .
+nohup hmmscan --domtblout proteoma_hmmscan_pfam.domtblout -E 0.001 --cpu 4 pfam_hmm/Pfam-A.hmm proteoma_completo_12sp.fasta > proteoma_hmmscan.log 2>&1 &
+
+# ver si sigue corriendo:  ps aux | grep hmmscan      (si ya no aparece, termino)
+# TRUCO para ir mas rapido: partir el FASTA en 4 partes y correr 4 hmmscan con --cpu 1 cada uno
+# (sin cambios en el resultado).
+
+PASO 2. Cuando termine, copiar el resultado a la carpeta CeMbio
+
+cp proteoma_hmmscan_pfam.domtblout "/mnt/c/Users/Daniela/OneDrive - Universidad Nacional de Colombia/Escritorio/Tareas/Trabajo C.elegans/CeMbio/"
+
+PASO 3. Avisame y yo corro el enriquecimiento. Si quieres correrlo tu:
+
+python3 scripts/enriquecimiento_pfam.py proteoma_hmmscan_pfam.domtblout secretoma_2592_combinado.fasta enriq 55534
+
+Salida: enriq_enriquecimiento_pfam.tsv (tabla con p y q de Benjamini-Hochberg) y .png (grafica).
+Metodo: por dominio Pfam, prueba hipergeometrica (equivalente a Fisher exacto de una cola) de
+secretoma vs resto del proteoma, una proteina cuenta una vez por dominio, i-Evalue <= 0.001,
+solo dominios presentes en >= 3 proteinas, correccion BH.

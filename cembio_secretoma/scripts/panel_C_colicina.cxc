@@ -1,0 +1,22 @@
+# Panel C (estilo Tagirdzhanova et al. 2025, Fig. 7C)
+# Modelo AlphaFold del homologo SwissProt (colicina E8, P09882) del secretoma CeMbio
+# (Pseudomonas berkeleyensis, CP059139.1_1228; 59 % identidad en el dominio DNasa)
+# superpuesto a la DNasa de colicina E9 cristalizada (PDB 1BXI, cadena B).
+# Uso: en ChimeraX -> File > Open -> este archivo (necesita internet para bajar las estructuras).
+
+close session
+alphafold fetch P09882             # modelo #1 (AlphaFold DB, coloreado por pLDDT)
+open 1bxi                       # estructura experimental #2
+delete #2/A                     # quita la proteina de inmunidad Im9; queda la DNasa (cadena B)
+delete #1 & @@bfactor<55        # como el paper: quita regiones desordenadas (pLDDT <= 55)
+matchmaker #2/B to #1           # superposicion (reporta RMSD en el Log)
+color bfactor #1 palette alphafold
+color #2 hotpink
+transparency #2 30 target c
+lighting soft
+graphics silhouettes true
+view
+2dlabels text "Colicina E9 DNasa (PDB: 1BXI)" xpos 0.03 ypos 0.10 size 18 color hotpink
+2dlabels text "P09882 (colicina E8), homologo de CP059139.1_1228 - P. berkeleyensis" xpos 0.03 ypos 0.05 size 16 color midnightblue
+save panel_C_colicina.png width 1600 height 1200 supersample 3
+# Barra de color pLDDT: Tools > General > Color Key (paleta alphafold: 0-50-70-90-100)

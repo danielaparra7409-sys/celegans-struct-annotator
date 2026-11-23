@@ -1,0 +1,22 @@
+# Panel D (estilo Tagirdzhanova et al. 2025, Fig. 7D)
+# Modelo AlphaFold de Endonucleasa I (P25736), homologo de CP058553.1_1367
+# (Enterobacter hormaechei; 91 % identidad) superpuesto a la endonucleasa Vvn
+# de Vibrio vulnificus cristalizada (PDB 1OUO, cadena A).
+# Uso: en ChimeraX -> File > Open -> este archivo (necesita internet).
+
+close session
+alphafold fetch P25736             # modelo #1 (AlphaFold DB, coloreado por pLDDT)
+open 1ouo                       # estructura experimental #2
+delete #1 & @@bfactor<55        # como el paper: quita regiones desordenadas (pLDDT <= 55)
+delete #1:1-22                  # quita el peptido senal (SignalP; UniProt 1-22), como el paper
+matchmaker #2/A to #1
+color bfactor #1 palette alphafold
+color #2 salmon
+transparency #2 30 target c
+lighting soft
+graphics silhouettes true
+view
+2dlabels text "Endonucleasa Vvn de Vibrio vulnificus (PDB: 1OUO)" xpos 0.03 ypos 0.10 size 18 color salmon
+2dlabels text "P25736 (Endonucleasa I), homologo de CP058553.1_1367 - E. hormaechei" xpos 0.03 ypos 0.05 size 16 color midnightblue
+save panel_D_endonucleasa.png width 1600 height 1200 supersample 3
+# Barra de color pLDDT: Tools > General > Color Key (paleta alphafold: 0-50-70-90-100)

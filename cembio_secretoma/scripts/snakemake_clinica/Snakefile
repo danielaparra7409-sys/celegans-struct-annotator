@@ -1,0 +1,111 @@
+# =============================================================================
+# Snakefile: anotacion Pfam del proteoma CeMbio + enriquecimiento del secretoma
+# Primer intento para la clinica de Snakemake (Aurelia), 29/10/2026
+#
+# Idea: lo que hoy hago a mano (partir el FASTA, correr 4 hmmscan, unir,
+# correr el enriquecimiento) escrito como reglas. Snakemake mira que ARCHIVOS
+# hay que producir y en que orden, y solo corre lo que falta.
+#
+# Uso (en WSL, dentro de esta carpeta):
+#   snakemake -n                      # simulacro: muestra que correria, sin correr nada
+#   snakemake --cores 4 --use-conda   # corre de verdad, hasta 4 tareas en paralelo
+# =============================================================================
+
+# Todos los parametros (rutas, umbrales, numero de trozos) viven en config.yaml,
+# asi el Snakefile no cambia cuando cambio de computador o de dataset.
+configfile: "config.yaml"
+
+# Nombres de los trozos: "01", "02", ... segun cuantos pida config.yaml.
+N_TROZOS = config["n_trozos"]
+TROZOS = [f"{i:02d}" for i in range(1, N_TROZOS + 1)]
+
+
+# -----------------------------------------------------------------------------
+# Regla "all": no hace nada por si misma; solo declara el resultado FINAL.
+# Snakemake trabaja hacia atras desde aqui para saber que reglas necesita.
+# -----------------------------------------------------------------------------
+rule all:
+    input:
+        "resultados/enriquecimiento/enriquecimiento_enriquecimiento_pfam.tsv"
+
+
+# -----------------------------------------------------------------------------
+# Regla 1 (scatter): partir el proteoma en N trozos.
+# Reparte las secuencias de forma alternada (1->trozo 1, 2->trozo 2, ...) para
+# que cada trozo tenga un tamano parecido y los procesos terminen a la vez.
+# -----------------------------------------------------------------------------
+rule partir_fasta:
+    input:
+        config["proteoma"]
+    output:
+        # expand() genera la lista: resultados/trozos/parte_01.fasta, parte_02.fasta, ...
+        expand("resultados/trozos/parte_{t}.fasta", t=TROZOS)
+    run:
+        # "run:" permite escribir Python directamente dentro de la regla.
+        salidas = [open(f, "w") for f in output]
+        i = -1
+        with open(input[0]) as fasta:
+            for linea in fasta:
+                if linea.startswith(">"):
+                    i += 1                      # nueva secuencia -> siguiente trozo
+                salidas[i % N_TROZOS].write(linea)
+        for s in salidas:
+            s.close()
+
+
+# -----------------------------------------------------------------------------
+# Regla 2: hmmscan sobre UN trozo. El comodin {t} hace que esta regla se
+# repita una vez por trozo; Snakemake corre las copias en paralelo (--cores).
+# Si el trozo 03 falla, los otros quedan hechos y solo se repite el 03.
+# -----------------------------------------------------------------------------
+rule hmmscan:
+    input:
+        fasta="resultados/trozos/parte_{t}.fasta",
+        hmm=config["pfam_hmm"]
+    output:
+        "resultados/hmmscan/parte_{t}.domtblout"
+    log:
+        "logs/hmmscan_{t}.log"          # mensajes y errores de cada trozo, por separado
+    threads: 1                          # 1 nucleo por trozo: mas eficiente que 4 hilos en 1 proceso
+    conda:
+        "envs/hmmer.yaml"               # entorno con HMMER; Snakemake lo crea solo (--use-conda)
+    shell:
+        # --noali y -o /dev/null: no guardar los alineamientos completos (enormes);
+        # solo necesitamos la tabla de dominios (--domtblout).
+        "hmmscan --domtblout {output} -E {config[evalue]} --cpu {threads} "
+        "--noali -o /dev/null {input.hmm} {input.fasta} 2> {log}"
+
+
+# -----------------------------------------------------------------------------
+# Regla 3 (gather): unir los N resultados en un solo archivo.
+# Solo arranca cuando TODOS los trozos terminaron (porque los pide como input).
+# -----------------------------------------------------------------------------
+rule unir_hmmscan:
+    input:
+        expand("resultados/hmmscan/parte_{t}.domtblout", t=TROZOS)
+    output:
+        "resultados/proteoma_hmmscan_pfam.domtblout"
+    shell:
+        "cat {input} > {output}"
+
+
+# -----------------------------------------------------------------------------
+# Regla 4: enriquecimiento secretoma vs resto del proteoma (mi script de Python).
+# -----------------------------------------------------------------------------
+rule enriquecimiento:
+    input:
+        dom="resultados/proteoma_hmmscan_pfam.domtblout",
+        secretoma=config["secretoma"]
+    output:
+        tsv="resultados/enriquecimiento/enriquecimiento_enriquecimiento_pfam.tsv",
+        png="resultados/enriquecimiento/enriquecimiento_enriquecimiento_pfam.png"
+    params:
+        prefijo="resultados/enriquecimiento/enriquecimiento",   # el script le agrega el sufijo
+        n_total=config["n_proteinas"]                           # denominador: proteoma completo
+    log:
+        "logs/enriquecimiento.log"
+    conda:
+        "envs/python.yaml"
+    shell:
+        "python scripts/enriquecimiento_pfam.py {input.dom} {input.secretoma} "
+        "{params.prefijo} {params.n_total} > {log} 2>&1"
