@@ -1,0 +1,13 @@
+organism_guess	genus	family	order	class	phylum	ncbi_synonym_or_reclassification	taxonomy_source	taxonomy_access_date
+Pseudomonas_lurida	Pseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota	—	NCBI Taxonomy ID:244566; Behrendt et al. 2007 IJSEM 57:979	2026-06-10
+Pseudomonas_berkeleyensis	Pseudomonas	Pseudomonadaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota	Nombre no encontrado como válidamente publicado en LPSN (2026-06-10); designación usada en Dirksen et al. 2020	NCBI Taxonomy; Dirksen et al. 2020 G3 10:3025	2026-06-10
+Sphingobacterium_multivorum	Sphingobacterium	Sphingobacteriaceae	Sphingobacteriales	Sphingobacteriia	Bacteroidota	—	NCBI Taxonomy ID:28454	2026-06-10
+Ochrobactrum_vermis	Ochrobactrum	Brucellaceae	Hyphomicrobiales	Alphaproteobacteria	Pseudomonadota	Propuesta de reclasificación a Brucella (Hördt et al. 2020 Front. Microbiol. 11:468) no adoptada universalmente	NCBI Taxonomy; Hördt et al. 2020	2026-06-10
+Pantoea_nemavictus	Pantoea	Erwiniaceae	Enterobacterales	Gammaproteobacteria	Pseudomonadota	Nombre efectivamente publicado pero no válidamente publicado bajo ICNP (Crosby et al. 2023 Front. Microbiol. 14:1254999)	NCBI Taxonomy; Dirksen et al. 2020 G3 10:3025	2026-06-10
+Comamonas_piscis	Comamonas	Comamonadaceae	Burkholderiales	Betaproteobacteria	Pseudomonadota	—	NCBI Taxonomy; Kang et al. 2016 IJSEM 66:780	2026-06-10
+Enterobacter_hormaechei	Enterobacter	Enterobacteriaceae	Enterobacterales	Gammaproteobacteria	Pseudomonadota	Taxonomía en revisión activa; parte del complejo E. cloacae (Sutton et al. 2018 F1000Res 7:521)	NCBI Taxonomy	2026-06-10
+Acinetobacter_guillouiae	Acinetobacter	Moraxellaceae	Pseudomonadales	Gammaproteobacteria	Pseudomonadota	Antes genomospecies 11; renombrada en Nemec et al. 2010 IJSEM 60:896	NCBI Taxonomy	2026-06-10
+Lelliottia_amnigena	Lelliottia	Enterobacteriaceae	Enterobacterales	Gammaproteobacteria	Pseudomonadota	Antes Enterobacter amnigenus; reclasificada en Brady et al. 2013 IJSEM Validation List 154	NCBI Taxonomy ID:61646	2026-06-10
+Chryseobacterium_scophthalmum	Chryseobacterium	Weeksellaceae	Flavobacteriales	Flavobacteriia	Bacteroidota	Antes Flavobacterium scophthalmum; transferida en Vandamme et al. 1994 IJSB 44:827	NCBI Taxonomy; Vandamme et al. 1994	2026-06-10
+Stenotrophomonas_indicatrix	Stenotrophomonas	Lysobacteraceae	Lysobacterales	Gammaproteobacteria	Pseudomonadota	—	NCBI Taxonomy; Weber et al. 2018 IJSEM 68:1	2026-06-10
+Sphingomonas_molluscorum	Sphingomonas	Sphingomonadaceae	Sphingomonadales	Alphaproteobacteria	Pseudomonadota	—	NCBI Taxonomy; Romanenko et al. 2007 IJSEM 57:358	2026-06-10

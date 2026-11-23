@@ -1,0 +1,8 @@
+metric	value
+total_eligible_accessions	11382
+resolved_in_status_file	8
+found	0
+not_found	4
+error	0
+dry_run	4
+pending_not_yet_attempted	11374
