@@ -58,3 +58,7 @@ docs/tables/proteome_structure_search_representatives_50_no_sequence.tsv
 # External spreadsheets
 *.xlsx
 *.xls
+
+# Excepción: tablas propias de cembio_secretoma (curación y enriquecimiento; no contienen datos de José)
+!cembio_secretoma/tablas/curacion_dominios.xlsx
+!cembio_secretoma/tablas/tabla_215_dominios_enriquecidos.xlsx
