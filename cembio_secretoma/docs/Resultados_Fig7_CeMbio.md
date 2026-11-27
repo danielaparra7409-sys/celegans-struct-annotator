@@ -24,6 +24,8 @@ Reproducir los paneles A–D de la Fig. 7 del paper (*Current Biology* 35:799) c
 
 Referencia del paper: 84 clusters y 79 % agrupado. Ningún umbral iguala ambos valores a la vez.
 
+Los números de la tabla son el resultado **automático** a cada umbral, antes de curar. Tras la curación manual a umbral 0,6 (fusiones de la sección de curación, ver abajo), el resultado final y vigente es **96 clusters, 400 dominios agrupados, 201 singletons**. Este es el número que aparece en el Panel A y en el resto del documento.
+
 **Por qué 0,6.** Con 0,8 aparecen 48 clusters extra (223 dominios). De ellos, 9 son homogéneos (por ejemplo GH43, subtilasa, SPOR, SLT, alfa-amilasa) y unos 25 son pares de dominios con funciones distintas (por ejemplo la DNasa de colicina junto a una NTPasa de ADN polimerasa III), probablemente agrupaciones espurias. Con 0,6 el diámetro máximo real es 0,597. La curación manual debe fusionar solo los 9 homogéneos.
 
 ## 4. Resultados
@@ -32,7 +34,7 @@ Referencia del paper: 84 clusters y 79 % agrupado. Ningún umbral iguala ambos v
 
 ![Panel A](dominios/corrida/final_AB/Fig7_CeMbio_A.png)
 
--   104 clusters (389 dominios) y 212 singletons.
+-   96 clusters (400 dominios agrupados) y 201 singletons, tras la curación manual (sección 3).
 -   Los tres dominios Endonuclease I (P25736_28_230, Q03091_74_283, O32150_72_280) quedan juntos en un solo cluster (cl07, diámetro 0,527).
 -   La DNasa de colicina (P09882_121_200) queda como singleton, como el cl42 del paper (cluster de una proteína justificado por similitud con el efector).
 -   Se destacan los clusters de secreción/toxinas (RHS, T6SS, RTX), flagelo/fimbrias y adhesión.
@@ -91,7 +93,7 @@ Dominio Endonuclease I de JACAWY010000001.1_1127 (*P. nemavictus*), representado
 ## 7. Pendiente
 
 -   [x] Foldseek de CdiA-CT (Q5L7M8_34_66): sin soporte.
--   [x] Curación parcial: 9 fusiones homogéneas de 0,8 y cluster clDNasa (`curacion/curacion_dominios.xlsx`; 105 clusters, 400 dominios). Falta tu revisión y más fusiones.
+-   [x] Curación: 9 fusiones homogéneas de 0,8 y cluster clDNasa (`curacion/curacion_dominios.xlsx`). Resultado final: 96 clusters, 400 dominios, 201 singletons.
 -   [ ] Decidir los 7 dominios "por revisar" del panel B.
 -   [x] Lámina A–D (borrador): `Figura7_CeMbio_lamina_AD.png/.pdf`. Falta ajustar leyenda y tamaños.
 
